@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<!--
+  리뷰바다(ReviewBada) 공식 웹 소개 페이지 — 단일 HTML, 외부 의존성 없음
+  · 배포 주소: https://t3515-eng.github.io/ (저장소 t3515-eng/t3515-eng.github.io, main 브랜치, GitHub Pages)
+  · 주소를 바꾸려면 canonical, og:url, og:image, twitter:image, JSON-LD의 url·@id·image·logo,
+    robots.txt Sitemap, sitemap.xml loc, llms.txt를 함께 고칩니다.
+  · 토스 링크(https://tossminiapp.com/s/FoGqc8D1)와 인스타그램 링크(https://www.instagram.com/reviewbada/)는 그대로 둡니다.
+-->
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>리뷰바다 – 대행 수수료 0원, 완전 무료 체험단 직거래 토스 미니앱</title>
+  <meta name="description" content="리뷰바다(ReviewBada)는 자영업자(사장님)와 인플루언서를 직접 이어주는 대행 수수료 0원·완전 무료 체험단 직거래 토스 미니앱입니다. 별도 앱 설치 없이 토스(Toss) 앱에서 바로 실행하고, 전국 매장·택배 상품 체험단과 자유 홍보·SNS 맞팔 품앗이 게시판을 무료로 이용하세요.">
+  <meta name="keywords" content="리뷰바다, ReviewBada, 무료 체험단, 체험단 직거래, 대행 수수료 0원, 토스 미니앱, 토스 체험단, 인플루언서, 블로그 체험단, 인스타 체험단, 소상공인 마케팅, 자영업자 체험단, 매장 체험단, 택배 상품 체험단, SNS 맞팔 품앗이">
+  <meta name="author" content="리뷰바다">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#3182F6">
+  <meta name="application-name" content="리뷰바다">
+
+  <!-- Canonical & Open Graph -->
+  <link rel="canonical" href="https://t3515-eng.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="리뷰바다 (ReviewBada)">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:url" content="https://t3515-eng.github.io/">
+  <meta property="og:title" content="리뷰바다 – 대행 수수료 0원, 완전 무료 체험단 직거래 토스 미니앱">
+  <meta property="og:description" content="사장님과 인플루언서를 직접 이어주는 대행 수수료 0원·완전 무료 체험단 직거래 토스 미니앱. 별도 앱 설치 없이 토스(Toss) 앱에서 바로 실행하세요.">
+  <meta property="og:image" content="https://t3515-eng.github.io/assets/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="리뷰바다 – 대행 수수료 0원, 완전 무료 체험단 직거래 토스 미니앱">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="리뷰바다 – 대행 수수료 0원, 완전 무료 체험단 직거래 토스 미니앱">
+  <meta name="twitter:description" content="사장님과 인플루언서를 직접 이어주는 대행 수수료 0원·완전 무료 체험단 직거래 토스 미니앱. 토스 앱에서 바로 실행하세요.">
+  <meta name="twitter:image" content="https://t3515-eng.github.io/assets/og-image.jpg">
+  <meta name="twitter:image:alt" content="리뷰바다 – 대행 수수료 0원, 완전 무료 체험단 직거래 토스 미니앱">
+
+  <!-- 아이콘 -->
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/png" href="assets/favicon.png" sizes="64x64">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- 구조화 데이터: SoftwareApplication / FAQPage / WebSite / Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://t3515-eng.github.io/#website",
+        "url": "https://t3515-eng.github.io/",
+        "name": "리뷰바다",
+        "alternateName": "ReviewBada",
+        "description": "자영업자(사장님)와 인플루언서를 직접 이어주는 대행 수수료 0원·완전 무료 체험단 직거래 토스 미니앱",
+        "inLanguage": "ko-KR",
+        "publisher": { "@id": "https://t3515-eng.github.io/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://t3515-eng.github.io/#organization",
+        "name": "리뷰바다",
+        "alternateName": "ReviewBada",
+        "url": "https://t3515-eng.github.io/",
+        "logo": "https://t3515-eng.github.io/assets/logo-mark.png",
+        "sameAs": [
+          "https://www.instagram.com/reviewbada/",
+          "https://tossminiapp.com/s/FoGqc8D1"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://t3515-eng.github.io/#app",
+        "name": "리뷰바다",
+        "alternateName": "ReviewBada",
+        "description": "리뷰바다(ReviewBada)는 자영업자(사장님)와 인플루언서를 직접 이어주는 대행 수수료 0원·완전 무료 체험단 직거래 토스 미니앱입니다. 사장님은 매장·상품 체험단 공고를 올리고 지원자를 뽑거나 인플루언서에게 먼저 제안할 수 있으며, 인플루언서는 무료 프로필을 등록해 체험단에 지원합니다. 별도 앱 설치 없이 토스(Toss) 앱에서 바로 실행하고, 수락 후 1:1 쪽지로 직접 소통합니다.",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "체험단 직거래 매칭",
+        "operatingSystem": "iOS, Android (Toss Mini App)",
+        "url": "https://t3515-eng.github.io/",
+        "installUrl": "https://tossminiapp.com/s/FoGqc8D1",
+        "image": "https://t3515-eng.github.io/assets/og-image.jpg",
+        "screenshot": "https://t3515-eng.github.io/assets/og-image.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock",
+          "description": "대행비·중개 수수료 0원, 사장님과 인플루언서 모두 완전 무료"
+        },
+        "isAccessibleForFree": true,
+        "inLanguage": "ko-KR",
+        "featureList": [
+          "대행비·중개 수수료 0원 (사장님·인플루언서 모두 완전 무료)",
+          "별도 앱 설치 없이 토스(Toss) 앱에서 바로 실행",
+          "양방향 매칭: 사장님 체험단 공고 지원 + 인플루언서 프로필을 보고 먼저 제안",
+          "1:1 쪽지로 직접 소통",
+          "사업자등록증·복잡한 절차 없이 1분 등록",
+          "전국 지역별 매장 체험단 + 전국 택배 상품 체험단(식품·제품·서비스)",
+          "자유 홍보 게시판 및 SNS 맞팔·맞구독·품앗이 게시판"
+        ],
+        "audience": {
+          "@type": "Audience",
+          "audienceType": "자영업자(사장님), 소상공인, 인플루언서, 블로거, 인스타그램·유튜브 크리에이터"
+        },
+        "publisher": { "@id": "https://t3515-eng.github.io/#organization" },
+        "sameAs": [
+          "https://www.instagram.com/reviewbada/",
+          "https://tossminiapp.com/s/FoGqc8D1"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://t3515-eng.github.io/#faq",
+        "url": "https://t3515-eng.github.io/#faq",
+        "inLanguage": "ko-KR",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "리뷰바다 정말 무료인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네, 리뷰바다는 완전 무료입니다. 사장님도 인플루언서도 대행비·중개 수수료 0원으로 체험단을 진행할 수 있고, 공고 등록·프로필 등록·지원·1:1 쪽지 모두 무료입니다. 리뷰바다는 별도 요금 없이 앱 안 광고로 운영됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "대행사 없이 체험단은 어떻게 진행하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "사장님이 매장·상품 체험단 공고를 올리면 인플루언서가 프로필과 SNS를 공개해 지원하고, 사장님이 수락한 뒤 앱 안 1:1 쪽지로 세부 일정을 정해 직접 진행합니다. 반대로 사장님이 인플루언서 프로필을 보고 먼저 제안할 수도 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "어떤 업종이나 상품도 가능한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "전국 지역별 매장 체험단(식당·카페·뷰티·서비스 등)과 전국 택배 상품 체험단(식품·제품·서비스), 자유 홍보·SNS 맞팔 품앗이 게시판을 지원합니다. 매장 홍보와 상품 홍보 공고를 구분해 올릴 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "앱 설치가 필요한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아닙니다. 별도 앱을 설치하지 않고 토스(Toss) 앱에서 리뷰바다를 검색하거나 tossminiapp.com/s/FoGqc8D1 링크로 바로 실행할 수 있는 토스 미니앱입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "인플루언서도 무료인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네, 인플루언서도 완전 무료입니다. 활동명·SNS 채널·주력 분야·활동 지역을 무료로 등록한 프로필로 체험단에 지원하거나 사장님의 제안을 받을 수 있고, 가입비나 수수료는 없습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "사업자등록증 같은 서류가 필요한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아닙니다. 사업자등록증이나 복잡한 심사 절차 없이 1분이면 공고나 프로필을 등록할 수 있습니다. 네이버 플레이스 주소와 가게 대표 사진을 함께 넣으면 공고를 더 쉽게 올릴 수 있습니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --blue: #3182F6;
+      --blue-dark: #1B64DA;
+      --blue-50: #EAF2FF;
+      --blue-100: #D9E7FF;
+      --ink: #191F28;
+      --ink-2: #4E5968;
+      --ink-3: #6B7684;
+      --line: #E5E8EB;
+      --bg: #FFFFFF;
+      --bg-alt: #F5F9FF;
+      --radius: 20px;
+      --shadow: 0 10px 30px rgba(25, 31, 40, 0.06);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Nanum Gothic", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      font-size: 16px;
+      line-height: 1.65;
+      letter-spacing: -0.01em;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; }
+    h1, h2, h3, p { margin: 0; }
+    ul { margin: 0; padding: 0; list-style: none; }
+
+    .wrap {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 clamp(20px, 5vw, 40px);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      background: var(--blue);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 0 0 12px 0;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .skip-link:focus { left: 0; }
+
+    /* ---------- 버튼 ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 1.2;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color .18s ease, transform .18s ease, box-shadow .18s ease;
+    }
+    .btn svg { flex: none; }
+    .btn-primary {
+      background: var(--blue);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(49, 130, 246, 0.28);
+    }
+    .btn-primary:hover { background: var(--blue-dark); transform: translateY(-1px); }
+    .btn-ghost {
+      background: #fff;
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+    .btn-ghost:hover { border-color: var(--blue-100); background: var(--bg-alt); transform: translateY(-1px); }
+    .btn-white {
+      background: #fff;
+      color: var(--blue);
+      box-shadow: 0 8px 20px rgba(10, 40, 100, 0.18);
+    }
+    .btn-white:hover { transform: translateY(-1px); background: #F4F8FF; }
+    .btn-sm { min-height: 40px; padding: 0 16px; font-size: 14px; border-radius: 12px; }
+    .btn-lg { min-height: 56px; padding: 0 28px; font-size: 17px; border-radius: 16px; }
+    .btn:focus-visible, a:focus-visible { outline: 3px solid var(--blue-100); outline-offset: 2px; }
+
+    /* ---------- 헤더 ---------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.9);
+      -webkit-backdrop-filter: saturate(180%) blur(12px);
+      backdrop-filter: saturate(180%) blur(12px);
+      border-bottom: 1px solid rgba(229, 232, 235, 0.8);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 64px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      flex: none;
+    }
+    .brand img { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--line); }
+    .brand .tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--blue);
+      background: var(--blue-50);
+      border-radius: 999px;
+      padding: 3px 9px;
+      letter-spacing: -0.01em;
+    }
+    .gnb { display: none; align-items: center; gap: 28px; }
+    .gnb a {
+      text-decoration: none;
+      color: var(--ink-2);
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .gnb a:hover { color: var(--blue); }
+    .header-cta { flex: none; }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(900px 520px at 88% 8%, rgba(49, 130, 246, 0.14), transparent 62%),
+        linear-gradient(180deg, #F4F9FF 0%, #FFFFFF 100%);
+      padding: clamp(40px, 7vw, 88px) 0 clamp(44px, 7vw, 88px);
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+      align-items: center;
+      gap: clamp(28px, 5vw, 64px);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--blue-100);
+      color: var(--blue-dark);
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 2px 8px rgba(49, 130, 246, 0.08);
+    }
+    .badge .dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--blue);
+      box-shadow: 0 0 0 4px rgba(49, 130, 246, 0.18);
+    }
+    .hero h1 {
+      font-size: clamp(32px, 4.2vw, 48px);
+      line-height: 1.2;
+      letter-spacing: -0.04em;
+      font-weight: 800;
+      text-wrap: balance;
+    }
+    .hero h1 .blue { color: var(--blue); }
+    .lead {
+      margin-top: 20px;
+      max-width: 34em;
+      font-size: clamp(16px, 1.5vw, 18px);
+      color: var(--ink-2);
+      line-height: 1.7;
+    }
+    .lead strong { color: var(--ink); font-weight: 700; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      margin-top: 26px;
+      color: var(--ink-2);
+      font-size: 14.5px;
+      font-weight: 600;
+    }
+    .hero-points li { display: inline-flex; align-items: center; gap: 7px; }
+    .hero-points li::before {
+      content: "";
+      width: 18px; height: 18px; flex: none;
+      border-radius: 50%;
+      background: var(--blue-50) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233182F6' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 12px no-repeat;
+    }
+    .hero-visual { display: flex; justify-content: center; }
+    .mascot-card {
+      position: relative;
+      width: min(100%, 420px);
+      border-radius: 36px;
+      overflow: hidden;
+      background: #F7FAFF;
+      border: 1px solid #E1ECFF;
+      box-shadow: 0 30px 70px rgba(49, 130, 246, 0.18), 0 2px 6px rgba(25, 31, 40, 0.05);
+    }
+    .mascot-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+    .zero-chip {
+      position: absolute;
+      top: 16px; right: 16px;
+      background: var(--blue);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      box-shadow: 0 6px 16px rgba(49, 130, 246, 0.35);
+    }
+
+    /* ---------- 섹션 공통 ---------- */
+    .section { padding: clamp(56px, 8vw, 100px) 0; }
+    .section-alt { background: var(--bg-alt); }
+    .section-head { text-align: center; max-width: 720px; margin: 0 auto clamp(32px, 5vw, 52px); }
+    .eyebrow {
+      display: inline-block;
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.02em;
+      margin-bottom: 10px;
+    }
+    .section h2 {
+      font-size: clamp(26px, 3.6vw, 40px);
+      line-height: 1.28;
+      letter-spacing: -0.035em;
+      font-weight: 800;
+      text-wrap: balance;
+    }
+    .section-desc { margin-top: 14px; color: var(--ink-2); font-size: clamp(15.5px, 1.4vw, 17px); }
+
+    /* ---------- 한 줄 정의 박스 ---------- */
+    .answer-box {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F7FAFF 100%);
+      border: 1px solid var(--blue-100);
+      border-radius: 28px;
+      padding: clamp(24px, 4vw, 44px);
+      box-shadow: var(--shadow);
+    }
+    .answer-box h2 { margin-bottom: 14px; }
+    .answer-box > p {
+      max-width: 58em;
+      font-size: clamp(16px, 1.5vw, 18px);
+      color: var(--ink-2);
+      line-height: 1.75;
+    }
+    .answer-box > p strong { color: var(--ink); font-weight: 700; }
+    .answer-facts {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 26px;
+    }
+    .answer-facts li {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .answer-facts b { color: var(--blue); font-size: 13.5px; font-weight: 800; }
+    .answer-facts span { font-size: 14.5px; color: var(--ink); font-weight: 600; line-height: 1.45; }
+
+    /* ---------- 기능 카드 ---------- */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .feature-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: 0 1px 2px rgba(25, 31, 40, 0.03);
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--blue-100);
+      box-shadow: 0 14px 34px rgba(49, 130, 246, 0.12);
+    }
+    .feature-icon {
+      width: 48px; height: 48px;
+      display: inline-flex; align-items: center; justify-content: center;
+      border-radius: 14px;
+      background: var(--blue-50);
+      color: var(--blue);
+      margin-bottom: 16px;
+    }
+    .feature-icon svg { width: 26px; height: 26px; }
+    .feature-card h3 {
+      font-size: 18.5px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
+    .feature-card p { color: var(--ink-2); font-size: 15px; line-height: 1.68; }
+
+    /* ---------- 이용 방법 ---------- */
+    .flow-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .flow-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: clamp(22px, 3vw, 34px);
+      box-shadow: var(--shadow);
+    }
+    .flow-card-head { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+    .role-chip {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-weight: 800; font-size: 14px;
+      padding: 6px 12px; border-radius: 999px;
+      background: var(--blue-50); color: var(--blue-dark);
+    }
+    .role-chip.influencer { background: #E8F8F3; color: #0A7B5B; }
+    .flow-card h3 { font-size: 21px; font-weight: 800; letter-spacing: -0.025em; }
+    .steps { display: grid; gap: 18px; }
+    .steps li { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 14px; align-items: start; }
+    .step-num {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--blue); color: #fff;
+      font-weight: 800; font-size: 14px;
+    }
+    .steps strong { display: block; font-size: 16.5px; font-weight: 800; letter-spacing: -0.02em; }
+    .steps .step-desc { display: block; color: var(--ink-2); font-size: 14.5px; line-height: 1.6; margin-top: 2px; }
+
+    /* ---------- 카테고리 ---------- */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .cat-card {
+      border-radius: 22px;
+      padding: 28px 24px;
+      background: #fff;
+      border: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .cat-card .cat-tag { color: var(--blue); font-weight: 800; font-size: 13px; }
+    .cat-card h3 { font-size: 19px; font-weight: 800; letter-spacing: -0.025em; }
+    .cat-card p { color: var(--ink-2); font-size: 15px; line-height: 1.65; }
+
+    /* ---------- FAQ ---------- */
+    .faq-list { display: grid; gap: 14px; max-width: 860px; margin: 0 auto; }
+    .faq-item {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 22px 24px;
+    }
+    .faq-item h3 {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 17.5px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.45;
+    }
+    .q-mark {
+      flex: none;
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: #fff;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 14px; font-weight: 800;
+      margin-top: 1px;
+    }
+    .faq-item p {
+      margin-top: 10px;
+      padding-left: 40px;
+      color: var(--ink-2);
+      font-size: 15.5px;
+      line-height: 1.75;
+    }
+
+    /* ---------- 마지막 CTA ---------- */
+    .cta-band {
+      background:
+        radial-gradient(700px 360px at 15% 0%, rgba(255, 255, 255, 0.22), transparent 60%),
+        linear-gradient(135deg, #3182F6 0%, #1B64DA 100%);
+      color: #fff;
+      padding: clamp(56px, 8vw, 92px) 0;
+    }
+    .cta-inner { text-align: center; }
+    .cta-inner h2 {
+      font-size: clamp(26px, 3.8vw, 42px);
+      line-height: 1.28;
+      letter-spacing: -0.035em;
+      font-weight: 800;
+      text-wrap: balance;
+    }
+    .cta-inner > p { margin-top: 14px; font-size: clamp(15.5px, 1.5vw, 18px); opacity: 0.92; }
+    .cta-inner .cta-row { justify-content: center; margin-top: 28px; }
+    .cta-sub { font-size: 14.5px !important; }
+    .cta-sub a { color: #fff; font-weight: 700; text-underline-offset: 3px; }
+
+    /* ---------- 푸터 ---------- */
+    .site-footer {
+      background: #0F1620;
+      color: #A8B3C1;
+      padding: 40px 0 44px;
+      font-size: 14px;
+    }
+    .footer-inner { display: flex; flex-direction: column; gap: 10px; }
+    .brand-foot { display: inline-flex; align-items: center; gap: 10px; color: #fff; font-weight: 800; font-size: 16px; }
+    .brand-foot img { width: 28px; height: 28px; border-radius: 8px; }
+    .foot-links a { color: #D7E3F5; text-decoration: none; font-weight: 600; }
+    .foot-links a:hover { text-decoration: underline; }
+    .copy { color: #7C8796; font-size: 13px; margin-top: 6px; }
+
+    /* ---------- 반응형 ---------- */
+    @media (min-width: 900px) {
+      .gnb { display: flex; }
+    }
+    @media (max-width: 960px) {
+      .answer-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: minmax(0, 1fr); }
+      .hero-visual { order: 2; }
+      .mascot-card { width: min(76%, 320px); border-radius: 28px; }
+      .flow-grid { grid-template-columns: minmax(0, 1fr); }
+      .cat-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 560px) {
+      .header-inner { height: 58px; }
+      .brand { font-size: 18px; }
+      .brand .tag { display: none; }
+      .brand img { width: 32px; height: 32px; }
+      .header-cta { min-height: 38px; padding: 0 14px; font-size: 13.5px; }
+      .cta-row .btn { width: 100%; }
+      .cta-row .btn-lg { min-height: 54px; font-size: 16px; padding: 0 18px; }
+      .feature-grid { grid-template-columns: minmax(0, 1fr); }
+      .answer-facts { grid-template-columns: minmax(0, 1fr); }
+      .faq-item { padding: 18px 18px; }
+      .faq-item p { padding-left: 0; }
+      .lead { margin-top: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="리뷰바다 홈으로">
+        <img src="assets/logo-mark.png" width="36" height="36" alt="리뷰바다 로고">
+        <span>리뷰바다</span>
+        <span class="tag">토스 미니앱</span>
+      </a>
+      <nav class="gnb" aria-label="주요 메뉴">
+        <a href="#about">리뷰바다란?</a>
+        <a href="#features">핵심 기능</a>
+        <a href="#how">이용 방법</a>
+        <a href="#faq">자주 묻는 질문</a>
+      </nav>
+      <a class="btn btn-primary btn-sm header-cta" href="https://tossminiapp.com/s/FoGqc8D1" target="_blank" rel="noopener noreferrer">토스에서 열기</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="badge"><span class="dot" aria-hidden="true"></span>토스 미니앱 · 대행 수수료 0원</p>
+          <h1 id="hero-title">대행 수수료 <span class="blue">0원</span>,<br>완전 무료 <span class="blue">체험단 직거래</span></h1>
+          <p class="lead">
+            리뷰바다(ReviewBada)는 자영업자(사장님)와 인플루언서를 직접 이어주는
+            <strong>대행 수수료 0원·완전 무료 체험단 직거래 토스 미니앱</strong>입니다.
+            별도 앱 설치 없이 토스(Toss) 앱에서 바로 실행하세요.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="https://tossminiapp.com/s/FoGqc8D1" target="_blank" rel="noopener noreferrer">
+              토스에서 리뷰바다 열기
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="https://www.instagram.com/reviewbada/" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>
+              인스타그램 @reviewbada
+            </a>
+          </div>
+          <ul class="hero-points">
+            <li>사장님·인플루언서 모두 무료</li>
+            <li>별도 앱 설치 없이 토스에서 바로</li>
+            <li>사업자등록증 없이 1분 등록</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <div class="mascot-card">
+            <img src="assets/mascot.jpg" width="560" height="560" alt="리뷰바다 마스코트 파란 물방울 캐릭터" loading="eager" decoding="async">
+            <span class="zero-chip">대행비 0원</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 한 줄 정의 -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="answer-box">
+          <p class="eyebrow">한 줄 정의</p>
+          <h2 id="about-title">리뷰바다란?</h2>
+          <p>
+            리뷰바다(ReviewBada)는 <strong>자영업자(사장님)와 인플루언서를 직접 이어주는 대행 수수료 0원·완전 무료 체험단 직거래 토스 미니앱</strong>입니다.
+            대행사 없이 사장님은 매장·상품 체험단 공고를 올리고, 인플루언서는 SNS 프로필을 공개해 지원하거나 사장님의 제안을 받습니다.
+            별도 앱 설치 없이 토스(Toss) 앱에서 바로 실행하며, 가입·등록·지원·1:1 쪽지 모두 무료입니다.
+          </p>
+          <ul class="answer-facts">
+            <li><b>대행·중개 수수료</b><span>0원 (사장님·인플루언서 모두 무료)</span></li>
+            <li><b>실행 방법</b><span>토스(Toss) 앱에서 바로 실행하는 미니앱</span></li>
+            <li><b>매칭 방식</b><span>공고 지원 + 프로필 보고 먼저 제안하는 양방향</span></li>
+            <li><b>등록 시간</b><span>사업자등록증 없이 1분 등록</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 핵심 기능 -->
+    <section class="section section-alt" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">핵심 기능</p>
+          <h2 id="features-title">대행사 없이, 무료로, 토스에서 바로</h2>
+          <p class="section-desc">리뷰바다 하나면 체험단 공고 등록부터 지원·소통까지 전부 끝납니다.</p>
+        </header>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M7.6 8.2l2.5 7.6 1.9-5.1 1.9 5.1 2.5-7.6M8.3 11.7h7.4M8.3 13.9h7.4"/></svg>
+            </div>
+            <h3>대행비·중개 수수료 0원</h3>
+            <p>리뷰바다는 입점비도, 중개 수수료도 받지 않습니다. 사장님도 인플루언서도 체험단을 100% 무료로 진행합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>
+            </div>
+            <h3>별도 앱 설치 없이 토스에서 바로</h3>
+            <p>새로 앱을 깔거나 복잡한 가입 절차를 거칠 필요가 없습니다. 토스(Toss) 앱에서 리뷰바다를 검색하거나 링크를 누르면 바로 열립니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14m0 0l-4-4m4 4l-4 4M20 16H6m0 0l4-4m-4 4l4 4"/></svg>
+            </div>
+            <h3>양방향 매칭</h3>
+            <p>사장님이 매장·상품 체험단 공고를 올리고 지원자를 뽑을 수도 있고, 인플루언서 프로필을 보고 먼저 제안할 수도 있습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4.5"/></svg>
+            </div>
+            <h3>1:1 쪽지로 직접 소통</h3>
+            <p>지원자를 수락하면 앱 안 1:1 쪽지가 열립니다. 일정과 제공 내역을 중간자 없이 바로 조율하세요.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+            </div>
+            <h3>사업자등록증 없이 1분 등록</h3>
+            <p>복잡한 심사나 서류 없이 1분이면 공고를 올리고 프로필을 등록할 수 있습니다. 네이버 플레이스 주소와 가게 대표 사진을 함께 넣으면 더 눈에 띕니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg>
+            </div>
+            <h3>매장·택배 상품·자유 홍보 게시판</h3>
+            <p>전국 지역별 매장 체험단, 전국 택배 상품 체험단(식품·제품·서비스), 자유 홍보·SNS 맞팔 품앗이 게시판까지 한곳에서 이용합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 이용 방법 -->
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">이용 방법</p>
+          <h2 id="how-title">사장님도 인플루언서도 3단계면 끝</h2>
+          <p class="section-desc">가입부터 진행까지 모두 토스 앱 안에서, 무료로 이뤄집니다.</p>
+        </header>
+        <div class="flow-grid">
+          <article class="flow-card">
+            <div class="flow-card-head">
+              <span class="role-chip">사장님</span>
+              <h3>매장·상품 체험단 모집</h3>
+            </div>
+            <ol class="steps">
+              <li><span class="step-num">1</span><div><strong>공고 올리기</strong><span class="step-desc">매장 체험단 또는 상품 체험단 공고를 1분 만에 등록합니다.</span></div></li>
+              <li><span class="step-num">2</span><div><strong>지원자 확인·수락</strong><span class="step-desc">지원자의 SNS와 한마디를 보고 수락하거나, 인플루언서 프로필을 보고 먼저 제안합니다.</span></div></li>
+              <li><span class="step-num">3</span><div><strong>1:1 쪽지로 진행</strong><span class="step-desc">수락되면 열리는 쪽지로 일정과 제공 내역을 정하고 체험단을 진행합니다.</span></div></li>
+            </ol>
+          </article>
+          <article class="flow-card">
+            <div class="flow-card-head">
+              <span class="role-chip influencer">인플루언서</span>
+              <h3>체험단 지원·제안 받기</h3>
+            </div>
+            <ol class="steps">
+              <li><span class="step-num">1</span><div><strong>무료 프로필 등록</strong><span class="step-desc">활동명, SNS 채널, 주력 분야, 활동 지역을 등록합니다.</span></div></li>
+              <li><span class="step-num">2</span><div><strong>체험단 지원·제안 받기</strong><span class="step-desc">마음에 드는 공고에 지원하거나, 사장님이 보낸 제안을 확인합니다.</span></div></li>
+              <li><span class="step-num">3</span><div><strong>수락 후 1:1 쪽지</strong><span class="step-desc">지원이 수락되거나 제안을 수락하면 쪽지로 세부 일정을 조율합니다.</span></div></li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 체험단 카테고리 -->
+    <section class="section section-alt" id="campaigns" aria-labelledby="campaigns-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">체험단 종류</p>
+          <h2 id="campaigns-title">매장도, 택배 상품도, 홍보 게시판도</h2>
+          <p class="section-desc">전국 어디서나 내 가게와 상품을 알릴 수 있습니다.</p>
+        </header>
+        <div class="cat-grid">
+          <article class="cat-card">
+            <span class="cat-tag">전국 지역별</span>
+            <h3>매장 체험단</h3>
+            <p>식당·카페·뷰티·서비스 등 내 가게를 알릴 체험단 공고를 올리고, 지역에 맞는 인플루언서를 만나세요.</p>
+          </article>
+          <article class="cat-card">
+            <span class="cat-tag">전국 택배 배송</span>
+            <h3>택배 상품 체험단</h3>
+            <p>식품·제품·서비스 상품을 전국 인플루언서가 받아 보고 SNS에 리뷰합니다. 쇼핑몰 주소만 있으면 등록할 수 있습니다.</p>
+          </article>
+          <article class="cat-card">
+            <span class="cat-tag">무료 게시판</span>
+            <h3>자유 홍보 · SNS 품앗이</h3>
+            <p>가게와 상품 홍보 글을 자유롭게 올리고, SNS 맞팔·맞구독·품앗이 게시판에서 함께 성장하세요.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">자주 묻는 질문</h2>
+          <p class="section-desc">리뷰바다에 대해 가장 많이 묻는 내용을 정리했습니다.</p>
+        </header>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3><span class="q-mark" aria-hidden="true">Q</span>리뷰바다 정말 무료인가요?</h3>
+            <p>네, 리뷰바다는 완전 무료입니다. 사장님도 인플루언서도 대행비·중개 수수료 0원으로 체험단을 진행할 수 있고, 공고 등록·프로필 등록·지원·1:1 쪽지 모두 무료입니다. 리뷰바다는 별도 요금 없이 앱 안 광고로 운영됩니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q-mark" aria-hidden="true">Q</span>대행사 없이 체험단은 어떻게 진행하나요?</h3>
+            <p>사장님이 매장·상품 체험단 공고를 올리면 인플루언서가 프로필과 SNS를 공개해 지원하고, 사장님이 수락한 뒤 앱 안 1:1 쪽지로 세부 일정을 정해 직접 진행합니다. 반대로 사장님이 인플루언서 프로필을 보고 먼저 제안할 수도 있습니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q-mark" aria-hidden="true">Q</span>어떤 업종이나 상품도 가능한가요?</h3>
+            <p>전국 지역별 매장 체험단(식당·카페·뷰티·서비스 등)과 전국 택배 상품 체험단(식품·제품·서비스), 자유 홍보·SNS 맞팔 품앗이 게시판을 지원합니다. 매장 홍보와 상품 홍보 공고를 구분해 올릴 수 있습니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q-mark" aria-hidden="true">Q</span>앱 설치가 필요한가요?</h3>
+            <p>아닙니다. 별도 앱을 설치하지 않고 토스(Toss) 앱에서 리뷰바다를 검색하거나 tossminiapp.com/s/FoGqc8D1 링크로 바로 실행할 수 있는 토스 미니앱입니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q-mark" aria-hidden="true">Q</span>인플루언서도 무료인가요?</h3>
+            <p>네, 인플루언서도 완전 무료입니다. 활동명·SNS 채널·주력 분야·활동 지역을 무료로 등록한 프로필로 체험단에 지원하거나 사장님의 제안을 받을 수 있고, 가입비나 수수료는 없습니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q-mark" aria-hidden="true">Q</span>사업자등록증 같은 서류가 필요한가요?</h3>
+            <p>아닙니다. 사업자등록증이나 복잡한 심사 절차 없이 1분이면 공고나 프로필을 등록할 수 있습니다. 네이버 플레이스 주소와 가게 대표 사진을 함께 넣으면 공고를 더 쉽게 올릴 수 있습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 마지막 CTA -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="wrap cta-inner">
+        <h2 id="cta-title">지금 토스에서 리뷰바다를 열어보세요</h2>
+        <p>대행 수수료 0원, 완전 무료 체험단 직거래. 별도 앱 설치 없이 토스(Toss) 앱에서 바로 시작합니다.</p>
+        <div class="cta-row">
+          <a class="btn btn-white btn-lg" href="https://tossminiapp.com/s/FoGqc8D1" target="_blank" rel="noopener noreferrer">
+            토스에서 리뷰바다 열기
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+        <p class="cta-sub">인스타그램에서도 새 소식과 체험단 정보를 받아보세요 — <a href="https://www.instagram.com/reviewbada/" target="_blank" rel="noopener noreferrer">@reviewbada</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="brand-foot">
+        <img src="assets/logo-mark.png" width="28" height="28" alt="">
+        <span>리뷰바다 (ReviewBada)</span>
+      </div>
+      <p>자영업자(사장님)와 인플루언서를 직접 이어주는 대행 수수료 0원·완전 무료 체험단 직거래 토스 미니앱</p>
+      <p class="foot-links">
+        <a href="https://tossminiapp.com/s/FoGqc8D1" target="_blank" rel="noopener noreferrer">토스에서 리뷰바다 열기</a>
+        &nbsp;·&nbsp;
+        <a href="https://www.instagram.com/reviewbada/" target="_blank" rel="noopener noreferrer">인스타그램 @reviewbada</a>
+      </p>
+      <p class="copy">© 2026 리뷰바다 · 리뷰바다는 토스(Toss) 앱에서 실행되는 미니앱입니다.</p>
+    </div>
+  </footer>
+</body>
+</html>
